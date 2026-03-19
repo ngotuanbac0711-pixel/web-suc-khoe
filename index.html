@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tin tức sức khỏe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- LOADING -->
+  <div id="loading">
+    <div class="spinner"></div>
+    <p>Đang tải dữ liệu...</p>
+  </div>
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="brand">Health News</div>
+
+    <nav class="nav">
+      <a href="#home">Trang chủ</a>
+      <a href="#news">Tin tức</a>
+      <a href="#nutrition">Dinh dưỡng</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <!-- Trang chủ -->
+    <section id="home" class="card">
+      <h2>Chào mừng đến với website tin tức sức khỏe</h2>
+      <p>
+        Website cung cấp các thông tin hữu ích về sức khỏe, dinh dưỡng và lối sống lành mạnh.
+        Người dùng có thể cập nhật tin tức mới nhất và các lời khuyên từ chuyên gia.
+      </p>
+    </section>
+
+    <!-- Tin tức -->
+    <section id="news" class="card">
+  <h2>Tin tức sức khỏe mới nhất</h2>
+
+  <div class="grid2">
+
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528" class="img-fluid">
+      <h4>Uống đủ nước mỗi ngày</h4>
+      <p>Việc uống đủ nước giúp cơ thể duy trì hoạt động tốt và cải thiện sức khỏe tổng thể.</p>
+    </div>
+
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438" class="img-fluid">
+      <h4>Tập thể dục thường xuyên</h4>
+      <p>Vận động giúp tăng cường hệ miễn dịch và giảm nguy cơ mắc bệnh.</p>
+    </div>
+
+  </div>
+</section>
+
+    <!-- Dinh dưỡng -->
+    <section id="nutrition" class="card">
+  <h2>Chế độ dinh dưỡng</h2>
+
+  <div class="grid2">
+
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352" class="img-fluid">
+      <h4>Ăn nhiều rau xanh</h4>
+      <p>Rau xanh cung cấp vitamin và chất xơ cần thiết cho cơ thể.</p>
+    </div>
+
+    <div class="box">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" class="img-fluid">
+      <h4>Hạn chế đồ ăn nhanh</h4>
+      <p>Đồ ăn nhanh có thể gây ảnh hưởng xấu đến sức khỏe nếu sử dụng thường xuyên.</p>
+    </div>
+
+  </div>
+</section>
+
+    <!-- Liên hệ -->
+    <section id="contact" class="card">
+      <h2>Liên hệ tư vấn sức khỏe</h2>
+
+      <form id="contactForm" class="form">
+        <label>
+          Họ tên
+          <input type="text" required placeholder="Nhập họ tên">
+        </label>
+
+        <label>
+          Email
+          <input type="email" required placeholder="Nhập email">
+        </label>
+
+        <label>
+          Nội dung
+          <input type="text" required placeholder="Nhập câu hỏi">
+        </label>
+
+        <button class="btn">Gửi</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <small>Website tin tức sức khỏe • HTML/CSS/JS</small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
